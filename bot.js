@@ -15,7 +15,7 @@ import Kinoqidir from "./elements/foydalanuvchi/Kinoqidir.js";
 import AddKino from "./elements/admin/AddKino.js";
 
 // Bot token va egasi
-const bot_token = "7800742220:AAEByvU8lJ42_ogEHDLn32bUtGVQSQZyQao";
+const bot_token = process.env.BOT_TOKEN;
 const ega = 8083369279;
 
 // Grammy botini yaratish
